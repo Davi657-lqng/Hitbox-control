@@ -54,3 +54,4 @@ if player then
     end
     player.CharacterAdded:Connect(onCharacterAdded)
 end
+Add hitboxControl.lua script
